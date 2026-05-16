@@ -21,8 +21,11 @@ export default function ScrollManager() {
       return () => window.clearTimeout(id);
     }
 
+    // Reset scroll immediately — both Lenis and native in case Lenis isn't ready
+    window.scrollTo(0, 0);
+    document.documentElement.scrollTop = 0;
+    document.body.scrollTop = 0;
     if (lenis) lenis.scrollTo(0, { immediate: true });
-    else window.scrollTo(0, 0);
   }, [pathname, hash]);
 
   return null;

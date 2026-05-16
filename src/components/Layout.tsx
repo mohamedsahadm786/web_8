@@ -12,10 +12,8 @@ import Cursor from './Cursor';
 import ScrollManager from './ScrollManager';
 
 function PageFade({ children }: { children: ReactNode }) {
-  const { pathname } = useLocation();
   return (
     <motion.main
-      key={pathname}
       initial={{ opacity: 0, y: 16 }}
       animate={{ opacity: 1, y: 0 }}
       exit={{ opacity: 0, y: -10 }}
