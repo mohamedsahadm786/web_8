@@ -1,0 +1,607 @@
+- generic [ref=e2]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: ⬡ Same-day dispatch across the UAE
+      - generic [ref=e9]: ⬡ ≥99% HPLC + Mass-Spec verified
+      - generic [ref=e10]: ⬡ Batch-specific certificate of analysis
+      - generic [ref=e11]: ⬡ For laboratory research use only
+    - generic [ref=e12]:
+      - generic [ref=e13]: ⬡ Same-day dispatch across the UAE
+      - generic [ref=e14]: ⬡ ≥99% HPLC + Mass-Spec verified
+      - generic [ref=e15]: ⬡ Batch-specific certificate of analysis
+      - generic [ref=e16]: ⬡ For laboratory research use only
+  - banner [ref=e17]:
+    - generic [ref=e18]:
+      - link "ALLUVI home" [ref=e19]:
+        - /url: /
+        - generic "ALLUVI" [ref=e20]:
+          - img [ref=e21]
+          - generic [ref=e24]: ALLUVI
+      - navigation [ref=e25]:
+        - link "Home" [ref=e26]:
+          - /url: /
+          - text: Home
+        - link "Catalogue" [ref=e28]:
+          - /url: /shop
+        - link "Why ALLUVI" [ref=e29]:
+          - /url: /#why
+        - link "FAQ" [ref=e30]:
+          - /url: /#faq
+        - link "Contact" [ref=e31]:
+          - /url: /#contact
+      - generic [ref=e32]:
+        - button "Search" [ref=e34]:
+          - img [ref=e35]
+        - button "Open cart" [ref=e39]:
+          - img [ref=e40]
+        - link "Shop Now" [ref=e44]:
+          - /url: /shop
+  - main [ref=e45]:
+    - generic [ref=e48]:
+      - generic [ref=e49]:
+        - img [ref=e51]
+        - generic [ref=e53]: ≥99% HPLC-verified purity
+      - generic [ref=e55]:
+        - img [ref=e57]
+        - generic [ref=e59]: Same-day dispatch across the UAE
+      - generic [ref=e61]:
+        - img [ref=e63]
+        - generic [ref=e65]: Batch-specific certificate of analysis
+      - generic [ref=e67]:
+        - img [ref=e69]
+        - generic [ref=e71]: Mass-spec confirmed identity
+      - generic [ref=e73]:
+        - img [ref=e75]
+        - generic [ref=e77]: Cold-chain handled, lab-grade packaging
+      - generic [ref=e79]:
+        - img [ref=e81]
+        - generic [ref=e83]: Trusted by 40+ UAE research labs
+      - generic [ref=e85]:
+        - img [ref=e87]
+        - generic [ref=e89]: ≥99% HPLC-verified purity
+      - generic [ref=e91]:
+        - img [ref=e93]
+        - generic [ref=e95]: Same-day dispatch across the UAE
+      - generic [ref=e97]:
+        - img [ref=e99]
+        - generic [ref=e101]: Batch-specific certificate of analysis
+      - generic [ref=e103]:
+        - img [ref=e105]
+        - generic [ref=e107]: Mass-spec confirmed identity
+      - generic [ref=e109]:
+        - img [ref=e111]
+        - generic [ref=e113]: Cold-chain handled, lab-grade packaging
+      - generic [ref=e115]:
+        - img [ref=e117]
+        - generic [ref=e119]: Trusted by 40+ UAE research labs
+    - generic [ref=e121]:
+      - generic [ref=e125]:
+        - generic [ref=e126]:
+          - generic [ref=e128]:
+            - img [ref=e129]
+            - text: Precision Research Peptides · UAE
+          - heading "Precision Peptides for Advanced Research." [level=1] [ref=e134]:
+            - text: Precision
+            - text: Peptides for Advanced
+            - text: Research.
+          - paragraph [ref=e135]: ALLUVI engineers high-purity research compounds — verified by HPLC and mass spectrometry, documented per batch, and dispatched the same day across all seven emirates.
+          - generic [ref=e136]:
+            - link "Explore Catalogue" [ref=e138]:
+              - /url: /shop
+              - text: Explore Catalogue
+              - img [ref=e139]
+            - link "Why ALLUVI" [ref=e142]:
+              - /url: "#why"
+          - generic [ref=e143]:
+            - generic [ref=e144]:
+              - generic [ref=e145]: ≥99%
+              - generic [ref=e146]: HPLC purity
+            - generic [ref=e147]:
+              - generic [ref=e148]: 24h
+              - generic [ref=e149]: UAE dispatch
+            - generic [ref=e150]:
+              - generic [ref=e151]: 40+
+              - generic [ref=e152]: Research labs
+        - generic [ref=e153]:
+          - generic [ref=e154]:
+            - img "ALLUVI research peptide" [ref=e156]
+            - generic [ref=e157]:
+              - img [ref=e158]
+              - generic [ref=e161]: Verified Lot
+            - generic [ref=e162]:
+              - img [ref=e163]
+              - generic [ref=e165]: Same-day UAE
+          - generic [ref=e167]:
+            - generic [ref=e168]: Batch COA
+            - generic [ref=e169]: Mass-spec confirmed
+      - generic [ref=e172]:
+        - link "BPC-157 & TB-500 40 MG BLEND" [ref=e173]:
+          - /url: /product/bpc-157-tb-500-40mg
+          - generic [ref=e175]: BPC-157 & TB-500 40 MG BLEND
+        - link "Glow 70 MG" [ref=e176]:
+          - /url: /product/glow-70mg
+          - generic [ref=e178]: Glow 70 MG
+        - link "NAD+ 1000 MG" [ref=e179]:
+          - /url: /product/nad-1000mg
+          - generic [ref=e181]: NAD+ 1000 MG
+        - link "Retatrutide 20 MG" [ref=e182]:
+          - /url: /product/retatrutide-20mg
+          - generic [ref=e184]: Retatrutide 20 MG
+        - link "Retatrutide 40 MG" [ref=e185]:
+          - /url: /product/retatrutide-40mg
+          - generic [ref=e187]: Retatrutide 40 MG
+        - link "Tirzepatide 5 MG" [ref=e188]:
+          - /url: /product/tirzepatide-5mg
+          - generic [ref=e190]: Tirzepatide 5 MG
+        - link "Tirzepatide 20 MG" [ref=e191]:
+          - /url: /product/tirzepatide-20mg
+          - generic [ref=e193]: Tirzepatide 20 MG
+        - link "Tirzepatide 40 MG" [ref=e194]:
+          - /url: /product/tirzepatide-40mg
+          - generic [ref=e196]: Tirzepatide 40 MG
+        - link "BPC-157 & TB-500 40 MG BLEND" [ref=e197]:
+          - /url: /product/bpc-157-tb-500-40mg
+          - generic [ref=e199]: BPC-157 & TB-500 40 MG BLEND
+        - link "Glow 70 MG" [ref=e200]:
+          - /url: /product/glow-70mg
+          - generic [ref=e202]: Glow 70 MG
+        - link "NAD+ 1000 MG" [ref=e203]:
+          - /url: /product/nad-1000mg
+          - generic [ref=e205]: NAD+ 1000 MG
+        - link "Retatrutide 20 MG" [ref=e206]:
+          - /url: /product/retatrutide-20mg
+          - generic [ref=e208]: Retatrutide 20 MG
+        - link "Retatrutide 40 MG" [ref=e209]:
+          - /url: /product/retatrutide-40mg
+          - generic [ref=e211]: Retatrutide 40 MG
+        - link "Tirzepatide 5 MG" [ref=e212]:
+          - /url: /product/tirzepatide-5mg
+          - generic [ref=e214]: Tirzepatide 5 MG
+        - link "Tirzepatide 20 MG" [ref=e215]:
+          - /url: /product/tirzepatide-20mg
+          - generic [ref=e217]: Tirzepatide 20 MG
+        - link "Tirzepatide 40 MG" [ref=e218]:
+          - /url: /product/tirzepatide-40mg
+          - generic [ref=e220]: Tirzepatide 40 MG
+    - generic [ref=e222]:
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - generic [ref=e226]: Research domains
+          - heading "Five fields of study." [level=2] [ref=e227]
+        - link "All compounds" [ref=e228]:
+          - /url: /shop
+          - text: All compounds
+          - img [ref=e229]
+      - generic [ref=e231]:
+        - link "Healing & Recovery 1 compound" [ref=e233]:
+          - /url: /shop?cat=Healing%20%26%20Recovery
+          - img [ref=e236]
+          - heading "Healing & Recovery" [level=3] [ref=e239]
+          - generic [ref=e240]:
+            - generic [ref=e241]: 1 compound
+            - img [ref=e242]
+        - link "Weight Management 5 compounds" [ref=e245]:
+          - /url: /shop?cat=Weight%20Management
+          - img [ref=e248]
+          - heading "Weight Management" [level=3] [ref=e250]
+          - generic [ref=e251]:
+            - generic [ref=e252]: 5 compounds
+            - img [ref=e253]
+        - link "Energy & Vitality 1 compound" [ref=e256]:
+          - /url: /shop?cat=Energy%20%26%20Vitality
+          - img [ref=e259]
+          - heading "Energy & Vitality" [level=3] [ref=e261]
+          - generic [ref=e262]:
+            - generic [ref=e263]: 1 compound
+            - img [ref=e264]
+        - link "Mood & Cognitive Curated soon" [ref=e267]:
+          - /url: /shop?cat=Mood%20%26%20Cognitive
+          - img [ref=e270]
+          - heading "Mood & Cognitive" [level=3] [ref=e275]
+          - generic [ref=e276]:
+            - generic [ref=e277]: Curated soon
+            - img [ref=e278]
+        - link "Anti-Aging 1 compound" [ref=e281]:
+          - /url: /shop?cat=Anti-Aging
+          - img [ref=e284]
+          - heading "Anti-Aging" [level=3] [ref=e287]
+          - generic [ref=e288]:
+            - generic [ref=e289]: 1 compound
+            - img [ref=e290]
+    - generic [ref=e293]:
+      - generic [ref=e294]:
+        - generic [ref=e295]:
+          - generic [ref=e297]: Our peptides
+          - heading "Reference-grade compounds, lot-verified." [level=2] [ref=e299]
+          - paragraph [ref=e301]: Every vial ships lyophilised, sealed and accompanied by a batch-specific certificate of analysis.
+        - link "View all 8" [ref=e303]:
+          - /url: /shop
+          - text: View all 8
+          - img [ref=e304]
+      - generic [ref=e307]:
+        - button "All" [ref=e308]: All
+        - button "Healing & Recovery" [ref=e310]: Healing & Recovery
+        - button "Weight Management" [ref=e312]: Weight Management
+        - button "Energy & Vitality" [ref=e314]: Energy & Vitality
+        - button "Mood & Cognitive" [ref=e316]: Mood & Cognitive
+        - button "Anti-Aging" [ref=e318]: Anti-Aging
+      - generic [ref=e320]:
+        - link "BPC-157 & TB-500 Hot 40 MG BLEND 01 / ALLUVI Healing & Recovery BPC-157 & TB-500 40 MG BLEND A dual-peptide recovery blend studied for tissue repair, angiogenesis and connective-tissue research models. Research price AED 450 Add BPC-157 & TB-500 to cart" [ref=e323]:
+          - /url: /product/bpc-157-tb-500-40mg
+          - generic [ref=e324]:
+            - img "BPC-157 & TB-500" [ref=e327]
+            - generic [ref=e329]:
+              - img [ref=e330]
+              - text: Hot
+            - generic [ref=e332]: 40 MG BLEND
+            - generic [ref=e333]: 01 / ALLUVI
+          - generic [ref=e334]:
+            - generic [ref=e335]: Healing & Recovery
+            - heading "BPC-157 & TB-500 40 MG BLEND" [level=3] [ref=e336]
+            - paragraph [ref=e337]: A dual-peptide recovery blend studied for tissue repair, angiogenesis and connective-tissue research models.
+            - generic [ref=e338]:
+              - generic [ref=e339]:
+                - generic [ref=e340]: Research price
+                - text: AED 450
+              - generic [ref=e341]:
+                - button "Add BPC-157 & TB-500 to cart" [ref=e342]:
+                  - img [ref=e343]
+                - img [ref=e346]
+        - link "Glow Hot 70 MG 02 / ALLUVI Anti-Aging Glow 70 MG A high-concentration anti-aging research blend exploring skin-quality, pigmentation and collagen pathways. Research price AED 520 Add Glow to cart" [ref=e350]:
+          - /url: /product/glow-70mg
+          - generic [ref=e351]:
+            - img "Glow" [ref=e354]
+            - generic [ref=e356]:
+              - img [ref=e357]
+              - text: Hot
+            - generic [ref=e359]: 70 MG
+            - generic [ref=e360]: 02 / ALLUVI
+          - generic [ref=e361]:
+            - generic [ref=e362]: Anti-Aging
+            - heading "Glow 70 MG" [level=3] [ref=e363]
+            - paragraph [ref=e364]: A high-concentration anti-aging research blend exploring skin-quality, pigmentation and collagen pathways.
+            - generic [ref=e365]:
+              - generic [ref=e366]:
+                - generic [ref=e367]: Research price
+                - text: AED 520
+              - generic [ref=e368]:
+                - button "Add Glow to cart" [ref=e369]:
+                  - img [ref=e370]
+                - img [ref=e373]
+        - link "NAD+ Hot 1000 MG 03 / ALLUVI Energy & Vitality NAD+ 1000 MG Nicotinamide adenine dinucleotide — a coenzyme central to cellular-energy and longevity research. Research price AED 380 Add NAD+ to cart" [ref=e377]:
+          - /url: /product/nad-1000mg
+          - generic [ref=e378]:
+            - img "NAD+" [ref=e381]
+            - generic [ref=e383]:
+              - img [ref=e384]
+              - text: Hot
+            - generic [ref=e386]: 1000 MG
+            - generic [ref=e387]: 03 / ALLUVI
+          - generic [ref=e388]:
+            - generic [ref=e389]: Energy & Vitality
+            - heading "NAD+ 1000 MG" [level=3] [ref=e390]
+            - paragraph [ref=e391]: Nicotinamide adenine dinucleotide — a coenzyme central to cellular-energy and longevity research.
+            - generic [ref=e392]:
+              - generic [ref=e393]:
+                - generic [ref=e394]: Research price
+                - text: AED 380
+              - generic [ref=e395]:
+                - button "Add NAD+ to cart" [ref=e396]:
+                  - img [ref=e397]
+                - img [ref=e400]
+        - link "Retatrutide Hot 20 MG 04 / ALLUVI Weight Management Retatrutide 20 MG A triple-agonist research peptide studied across GLP-1, GIP and glucagon receptor pathways. Research price AED 410 Add Retatrutide to cart" [ref=e404]:
+          - /url: /product/retatrutide-20mg
+          - generic [ref=e405]:
+            - img "Retatrutide" [ref=e408]
+            - generic [ref=e410]:
+              - img [ref=e411]
+              - text: Hot
+            - generic [ref=e413]: 20 MG
+            - generic [ref=e414]: 04 / ALLUVI
+          - generic [ref=e415]:
+            - generic [ref=e416]: Weight Management
+            - heading "Retatrutide 20 MG" [level=3] [ref=e417]
+            - paragraph [ref=e418]: A triple-agonist research peptide studied across GLP-1, GIP and glucagon receptor pathways.
+            - generic [ref=e419]:
+              - generic [ref=e420]:
+                - generic [ref=e421]: Research price
+                - text: AED 410
+              - generic [ref=e422]:
+                - button "Add Retatrutide to cart" [ref=e423]:
+                  - img [ref=e424]
+                - img [ref=e427]
+        - link "Retatrutide 40 MG 05 / ALLUVI Weight Management Retatrutide 40 MG The high-capacity Retatrutide vial for extended triple-agonist metabolic research. Research price AED 690 Add Retatrutide to cart" [ref=e431]:
+          - /url: /product/retatrutide-40mg
+          - generic [ref=e432]:
+            - img "Retatrutide" [ref=e435]
+            - generic [ref=e436]: 40 MG
+            - generic [ref=e437]: 05 / ALLUVI
+          - generic [ref=e438]:
+            - generic [ref=e439]: Weight Management
+            - heading "Retatrutide 40 MG" [level=3] [ref=e440]
+            - paragraph [ref=e441]: The high-capacity Retatrutide vial for extended triple-agonist metabolic research.
+            - generic [ref=e442]:
+              - generic [ref=e443]:
+                - generic [ref=e444]: Research price
+                - text: AED 690
+              - generic [ref=e445]:
+                - button "Add Retatrutide to cart" [ref=e446]:
+                  - img [ref=e447]
+                - img [ref=e450]
+        - link "Tirzepatide 5 MG 06 / ALLUVI Weight Management Tirzepatide 5 MG An entry-scale dual-agonist research vial for GLP-1 and GIP metabolic study. Research price AED 190 Add Tirzepatide to cart" [ref=e454]:
+          - /url: /product/tirzepatide-5mg
+          - generic [ref=e455]:
+            - img "Tirzepatide" [ref=e458]
+            - generic [ref=e459]: 5 MG
+            - generic [ref=e460]: 06 / ALLUVI
+          - generic [ref=e461]:
+            - generic [ref=e462]: Weight Management
+            - heading "Tirzepatide 5 MG" [level=3] [ref=e463]
+            - paragraph [ref=e464]: An entry-scale dual-agonist research vial for GLP-1 and GIP metabolic study.
+            - generic [ref=e465]:
+              - generic [ref=e466]:
+                - generic [ref=e467]: Research price
+                - text: AED 190
+              - generic [ref=e468]:
+                - button "Add Tirzepatide to cart" [ref=e469]:
+                  - img [ref=e470]
+                - img [ref=e473]
+    - generic [ref=e483]:
+      - generic [ref=e485]: Peak performance
+      - heading "Unlock your peak research." [level=2] [ref=e487]
+      - paragraph [ref=e489]: From recovery science to metabolic study, ALLUVI supplies the verified inputs that make demanding protocols reproducible.
+      - generic [ref=e491]:
+        - generic [ref=e492]: Recovery
+        - generic [ref=e493]: Metabolic
+        - generic [ref=e494]: Longevity
+      - link "Explore the range" [ref=e496]:
+        - /url: /shop
+        - text: Explore the range
+        - img [ref=e497]
+    - generic [ref=e501]:
+      - generic [ref=e502]:
+        - generic [ref=e503]:
+          - generic [ref=e505]: Why ALLUVI
+          - heading "Science, verified — not promised." [level=2] [ref=e507]
+          - paragraph [ref=e509]: ALLUVI exists because reproducible research needs reproducible inputs. We treat every vial as data.
+        - generic [ref=e510]:
+          - generic [ref=e512]:
+            - img [ref=e514]
+            - generic [ref=e517]:
+              - heading "Verified Purity" [level=3] [ref=e518]
+              - paragraph [ref=e519]: Every lot is analysed by reverse-phase HPLC and confirmed by mass spectrometry before it leaves the lab.
+          - generic [ref=e521]:
+            - img [ref=e523]
+            - generic [ref=e526]:
+              - heading "Cleanroom Origin" [level=3] [ref=e527]
+              - paragraph [ref=e528]: Compounds are lyophilised under inert atmosphere in a controlled, temperature-logged environment.
+          - generic [ref=e530]:
+            - img [ref=e532]
+            - generic [ref=e536]:
+              - heading "Same-Day UAE Dispatch" [level=3] [ref=e537]
+              - paragraph [ref=e538]: Confirmed orders ship the same day with cold-chain handling across all seven emirates.
+      - generic [ref=e539]:
+        - generic [ref=e542]:
+          - img "ALLUVI research environment" [ref=e544]
+          - generic [ref=e546]:
+            - img [ref=e547]
+            - generic [ref=e552]: Controlled environment
+        - generic [ref=e553]:
+          - generic [ref=e555]:
+            - generic [ref=e557]: 0.0%
+            - generic [ref=e558]: Average HPLC purity
+          - generic [ref=e560]:
+            - generic [ref=e562]: 0+
+            - generic [ref=e563]: UAE research labs served
+          - generic [ref=e565]:
+            - generic [ref=e567]: 0+
+            - generic [ref=e568]: Vials documented & shipped
+          - generic [ref=e570]:
+            - generic [ref=e572]: 0h
+            - generic [ref=e573]: Typical dispatch window
+    - generic [ref=e581]:
+      - generic [ref=e583]: Science meets wellness
+      - heading "Where data becomes discovery." [level=2] [ref=e585]
+      - paragraph [ref=e587]: Every ALLUVI compound is a documented data point — traceable from cleanroom to certificate, so your findings stand on solid ground.
+      - generic [ref=e589]:
+        - generic [ref=e590]: HPLC verified
+        - generic [ref=e591]: Mass-spec
+        - generic [ref=e592]: Batch COA
+      - link "Why ALLUVI" [ref=e594]:
+        - /url: /#why
+        - text: Why ALLUVI
+        - img [ref=e595]
+    - generic [ref=e599]:
+      - generic [ref=e600]:
+        - generic [ref=e601]:
+          - generic [ref=e603]: Common questions
+          - heading "Answers, straight." [level=2] [ref=e605]
+          - paragraph [ref=e607]: Everything researchers ask before their first ALLUVI order.
+        - generic [ref=e609]:
+          - img [ref=e610]
+          - paragraph [ref=e615]: Still have a question?
+          - paragraph [ref=e616]: Our technical team answers purity, storage and dispatch queries directly.
+          - link "Ask on WhatsApp" [ref=e617]:
+            - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I%20have%20a%20question%20about%20your%20research%20peptides.
+            - img [ref=e618]
+            - text: Ask on WhatsApp
+      - generic [ref=e622]:
+        - generic [ref=e623]:
+          - button "01 What exactly does ALLUVI sell?" [expanded] [ref=e624]:
+            - generic [ref=e625]: "01"
+            - generic [ref=e626]: What exactly does ALLUVI sell?
+            - img [ref=e628]
+          - paragraph [ref=e631]: ALLUVI supplies high-purity research peptides and compounds intended strictly for in-vitro laboratory research and development. Our products are reference materials — not drugs, supplements or products for human or animal consumption.
+        - button "02 How do you verify purity?" [ref=e633]:
+          - generic [ref=e634]: "02"
+          - generic [ref=e635]: How do you verify purity?
+          - img [ref=e637]
+        - button "03 How fast is delivery in the UAE?" [ref=e640]:
+          - generic [ref=e641]: "03"
+          - generic [ref=e642]: How fast is delivery in the UAE?
+          - img [ref=e644]
+        - button "04 How should compounds be stored?" [ref=e647]:
+          - generic [ref=e648]: "04"
+          - generic [ref=e649]: How should compounds be stored?
+          - img [ref=e651]
+        - button "05 How do I place a research order?" [ref=e654]:
+          - generic [ref=e655]: "05"
+          - generic [ref=e656]: How do I place a research order?
+          - img [ref=e658]
+    - generic [ref=e662]:
+      - generic [ref=e664]:
+        - img [ref=e666]
+        - generic [ref=e669]:
+          - heading "≥99% Purity" [level=3] [ref=e670]
+          - paragraph [ref=e671]: HPLC + mass-spec verified on every lot.
+      - generic [ref=e673]:
+        - img [ref=e675]
+        - generic [ref=e678]:
+          - heading "Batch COA" [level=3] [ref=e679]
+          - paragraph [ref=e680]: A signed certificate of analysis with each order.
+      - generic [ref=e682]:
+        - img [ref=e684]
+        - generic [ref=e688]:
+          - heading "UAE-Wide" [level=3] [ref=e689]
+          - paragraph [ref=e690]: Same-day dispatch across all seven emirates.
+      - generic [ref=e692]:
+        - img [ref=e694]
+        - generic [ref=e696]:
+          - heading "Research-Grade" [level=3] [ref=e697]
+          - paragraph [ref=e698]: Cleanroom lyophilised, inert-atmosphere sealed.
+    - generic [ref=e700]:
+      - generic [ref=e705]:
+        - generic [ref=e706]:
+          - generic [ref=e707]: Research circle
+          - heading "Unlock 10% off your first order." [level=2] [ref=e708]
+          - paragraph [ref=e709]: Join the ALLUVI research circle for purity bulletins, new compound releases and a one-time 10% research credit.
+        - generic [ref=e710]:
+          - generic [ref=e711]:
+            - textbox "researcher@lab.ae" [ref=e712]
+            - button "Subscribe" [ref=e713]:
+              - text: Subscribe
+              - img [ref=e714]
+          - paragraph [ref=e716]: No spam. Unsubscribe anytime. Research use only.
+      - generic [ref=e717]:
+        - generic [ref=e719]:
+          - generic [ref=e720]:
+            - generic [ref=e721]: Get in touch
+            - heading "Talk to the ALLUVI lab." [level=3] [ref=e722]
+            - paragraph [ref=e723]: Order confirmations, technical data and bulk enquiries are handled directly over WhatsApp.
+          - link "Message ALLUVI" [ref=e724]:
+            - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I'd%20like%20to%20discuss%20a%20research%20order.
+            - img [ref=e725]
+            - text: Message ALLUVI
+        - generic [ref=e728]:
+          - link "Email hello@alluvi.com" [ref=e730]:
+            - /url: mailto:hello@alluvi.com
+            - img [ref=e732]
+            - generic [ref=e735]:
+              - text: Email
+              - paragraph [ref=e736]: hello@alluvi.com
+          - link "Phone +971 50 000 0000" [ref=e738]:
+            - /url: tel:+971500000000
+            - img [ref=e740]
+            - generic [ref=e742]:
+              - text: Phone
+              - paragraph [ref=e743]: +971 50 000 0000
+          - generic [ref=e745]:
+            - img [ref=e747]
+            - generic [ref=e750]:
+              - text: Lab
+              - paragraph [ref=e751]: Dubai Science Park, Dubai, United Arab Emirates
+          - generic [ref=e753]:
+            - img [ref=e755]
+            - generic [ref=e758]:
+              - text: Hours
+              - paragraph [ref=e759]: Sun–Fri · 09:00–18:00 GST
+  - contentinfo [ref=e760]:
+    - generic:
+      - generic: ALLUVI
+    - generic [ref=e761]:
+      - generic [ref=e762]:
+        - generic [ref=e763]:
+          - generic "ALLUVI" [ref=e764]:
+            - img [ref=e765]
+            - generic [ref=e768]: ALLUVI
+          - paragraph [ref=e769]: High-purity research compounds — engineered, verified and dispatched across the UAE.
+          - generic [ref=e770]:
+            - link "hello@alluvi.com" [ref=e771]:
+              - /url: mailto:hello@alluvi.com
+              - img [ref=e772]
+              - text: hello@alluvi.com
+            - link "+971 50 000 0000" [ref=e775]:
+              - /url: tel:+971500000000
+              - img [ref=e776]
+              - text: +971 50 000 0000
+            - paragraph [ref=e778]:
+              - img [ref=e779]
+              - text: Dubai Science Park, Dubai, United Arab Emirates
+        - generic [ref=e782]:
+          - heading "Explore" [level=3] [ref=e783]
+          - list [ref=e784]:
+            - listitem [ref=e785]:
+              - link "Home" [ref=e786]:
+                - /url: /
+            - listitem [ref=e787]:
+              - link "All Peptides" [ref=e788]:
+                - /url: /shop
+            - listitem [ref=e789]:
+              - link "Why ALLUVI" [ref=e790]:
+                - /url: /#why
+            - listitem [ref=e791]:
+              - link "FAQ" [ref=e792]:
+                - /url: /#faq
+            - listitem [ref=e793]:
+              - link "Contact" [ref=e794]:
+                - /url: /#contact
+        - generic [ref=e795]:
+          - heading "Categories" [level=3] [ref=e796]
+          - list [ref=e797]:
+            - listitem [ref=e798]:
+              - link "Healing & Recovery" [ref=e799]:
+                - /url: /shop?cat=Healing+%26+Recovery
+            - listitem [ref=e800]:
+              - link "Weight Management" [ref=e801]:
+                - /url: /shop?cat=Weight+Management
+            - listitem [ref=e802]:
+              - link "Energy & Vitality" [ref=e803]:
+                - /url: /shop?cat=Energy+%26+Vitality
+            - listitem [ref=e804]:
+              - link "Anti-Aging" [ref=e805]:
+                - /url: /shop?cat=Anti-Aging
+        - generic [ref=e806]:
+          - heading "Legal" [level=3] [ref=e807]
+          - list [ref=e808]:
+            - listitem [ref=e809]:
+              - link "Research Disclaimer" [ref=e810]:
+                - /url: /#disclaimer
+            - listitem [ref=e811]:
+              - link "Privacy Policy" [ref=e812]:
+                - /url: /#disclaimer
+            - listitem [ref=e813]:
+              - link "Terms & Conditions" [ref=e814]:
+                - /url: /#disclaimer
+            - listitem [ref=e815]:
+              - link "Shipping & Returns" [ref=e816]:
+                - /url: /#disclaimer
+      - generic [ref=e817]:
+        - paragraph [ref=e818]: Research-use disclaimer
+        - paragraph [ref=e819]: All ALLUVI products are sold strictly as reference materials for in-vitro laboratory research and development use only. They are not drugs, foods, cosmetics or supplements, and are not intended to diagnose, treat, cure or prevent any condition, nor for human or veterinary consumption. By ordering you confirm you are a qualified researcher.
+      - generic [ref=e820]:
+        - paragraph [ref=e821]: © 2026 ALLUVI — Precision research peptides.
+        - generic [ref=e822]:
+          - link "i" [ref=e823]:
+            - /url: https://instagram.com
+          - link "x" [ref=e824]:
+            - /url: https://x.com
+          - link "l" [ref=e825]:
+            - /url: https://linkedin.com
+          - link "t" [ref=e826]:
+            - /url: https://telegram.org
+          - button "Back to top" [ref=e827]:
+            - img [ref=e828]
+  - link "Chat on WhatsApp" [ref=e830]:
+    - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I'd%20like%20to%20ask%20about%20your%20research%20peptides.
+    - img [ref=e831]
+    - generic: Chat with ALLUVI

@@ -1,0 +1,390 @@
+- generic [ref=e2]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - generic [ref=e8]: ⬡ Same-day dispatch across the UAE
+      - generic [ref=e9]: ⬡ ≥99% HPLC + Mass-Spec verified
+      - generic [ref=e10]: ⬡ Batch-specific certificate of analysis
+      - generic [ref=e11]: ⬡ For laboratory research use only
+    - generic [ref=e12]:
+      - generic [ref=e13]: ⬡ Same-day dispatch across the UAE
+      - generic [ref=e14]: ⬡ ≥99% HPLC + Mass-Spec verified
+      - generic [ref=e15]: ⬡ Batch-specific certificate of analysis
+      - generic [ref=e16]: ⬡ For laboratory research use only
+  - banner [ref=e17]:
+    - generic [ref=e18]:
+      - link "ALLUVI home" [ref=e19]:
+        - /url: /
+        - generic "ALLUVI" [ref=e20]:
+          - img [ref=e21]
+          - generic [ref=e24]: ALLUVI
+      - navigation [ref=e25]:
+        - link "Home" [ref=e26]:
+          - /url: /
+        - link "Catalogue" [ref=e27]:
+          - /url: /shop
+        - link "Why ALLUVI" [ref=e28]:
+          - /url: /#why
+        - link "FAQ" [ref=e29]:
+          - /url: /#faq
+        - link "Contact" [ref=e30]:
+          - /url: /#contact
+      - generic [ref=e31]:
+        - button "Search" [ref=e33]:
+          - img [ref=e34]
+        - button "Open cart" [ref=e38]:
+          - img [ref=e39]
+          - generic [ref=e418]: "1"
+        - link "Shop Now" [ref=e43]:
+          - /url: /shop
+  - main [ref=e44]:
+    - generic [ref=e45]:
+      - generic [ref=e47]:
+        - link "Home" [ref=e48]:
+          - /url: /
+        - generic [ref=e49]: /
+        - link "Catalogue" [ref=e50]:
+          - /url: /shop
+        - generic [ref=e51]: /
+        - generic [ref=e52]: Retatrutide
+      - generic [ref=e54]:
+        - generic [ref=e56]:
+          - generic [ref=e57]:
+            - img "Retatrutide view 1" [ref=e60]
+            - generic [ref=e62]:
+              - img [ref=e63]
+              - generic [ref=e66]: ≥99% Purity
+            - generic [ref=e68]:
+              - img [ref=e69]
+              - generic [ref=e72]: Batch COA
+          - generic [ref=e73]:
+            - button "View image 1" [ref=e74]
+            - button "View image 2" [ref=e75]
+            - button "View image 3" [ref=e76]
+            - button "View image 4" [ref=e77]
+        - generic [ref=e79]:
+          - generic [ref=e80]:
+            - generic [ref=e81]: Weight Management
+            - generic [ref=e82]: 20 MG
+            - generic [ref=e83]: Hot
+          - heading "Retatrutide" [level=1] [ref=e84]
+          - generic [ref=e85]:
+            - generic "5 out of 5" [ref=e86]:
+              - img [ref=e87]
+              - img [ref=e89]
+              - img [ref=e91]
+              - img [ref=e93]
+              - img [ref=e95]
+            - generic [ref=e97]: Trusted across UAE labs
+          - paragraph [ref=e98]: A triple-agonist research peptide studied across GLP-1, GIP and glucagon receptor pathways.
+          - generic [ref=e99]:
+            - generic [ref=e100]:
+              - text: Research price
+              - generic [ref=e101]: AED 410
+            - generic [ref=e102]:
+              - button "Decrease quantity" [ref=e103]:
+                - img [ref=e104]
+              - generic [ref=e105]: "1"
+              - button "Increase quantity" [ref=e106]:
+                - img [ref=e107]
+          - generic [ref=e109]:
+            - button "Add to cart — AED 410" [active] [ref=e110]:
+              - generic [ref=e111]: Add to cart — AED 410
+            - link "Enquire" [ref=e112]:
+              - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I'd%20like%20more%20information%20about%20%22Retatrutide%2020%20MG%22.%20Could%20you%20share%20purity%20data%20and%20availability%3F
+              - img [ref=e113]
+              - text: Enquire
+          - generic [ref=e116]:
+            - generic [ref=e117]:
+              - text: Form
+              - paragraph [ref=e118]: Lyophilised powder
+            - generic [ref=e119]:
+              - text: Purity
+              - paragraph [ref=e120]: ≥99% (HPLC + MS)
+            - generic [ref=e121]:
+              - text: Vial
+              - paragraph [ref=e122]: 20mg
+            - generic [ref=e123]:
+              - text: Storage
+              - paragraph [ref=e124]: −20°C, desiccated
+          - generic [ref=e125]:
+            - img [ref=e126]
+            - paragraph [ref=e129]: Reference material for in-vitro laboratory research only. Not for human or veterinary use.
+      - generic [ref=e131]:
+        - generic [ref=e133]:
+          - generic [ref=e134]: Compound profile
+          - heading "About Retatrutide" [level=2] [ref=e135]
+          - generic [ref=e136]:
+            - paragraph [ref=e137]: ALLUVI Retatrutide 20mg is a next-generation triple-receptor agonist research peptide, investigated for its simultaneous activity at GLP-1, GIP and glucagon receptors. It is a leading reference material in metabolic and weight-regulation research.
+            - paragraph [ref=e138]: Each 20mg vial is lyophilised under inert gas and verified at ≥99% purity by reverse-phase HPLC with mass-spec confirmation. A batch certificate accompanies every order.
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - generic [ref=e142]: "01"
+            - generic [ref=e143]:
+              - heading "Triple-agonist study" [level=3] [ref=e144]
+              - paragraph [ref=e145]: Activity across three metabolic receptor pathways in one molecule.
+          - generic [ref=e146]:
+            - generic [ref=e147]: "02"
+            - generic [ref=e148]:
+              - heading "Weight-regulation models" [level=3] [ref=e149]
+              - paragraph [ref=e150]: A current reference compound in appetite and energy-balance research.
+          - generic [ref=e151]:
+            - generic [ref=e152]: "03"
+            - generic [ref=e153]:
+              - heading "Verified identity" [level=3] [ref=e154]
+              - paragraph [ref=e155]: HPLC + mass-spec confirmation on every lot.
+      - generic [ref=e157]:
+        - generic [ref=e158]:
+          - generic [ref=e160]: Field notes
+          - heading "What researchers say." [level=2] [ref=e162]
+        - generic [ref=e163]:
+          - generic [ref=e165]:
+            - generic "5 out of 5" [ref=e166]:
+              - img [ref=e167]
+              - img [ref=e169]
+              - img [ref=e171]
+              - img [ref=e173]
+              - img [ref=e175]
+            - paragraph [ref=e177]: “The certificates of analysis are genuine and batch-specific. ALLUVI is the first UAE supplier whose HPLC data has matched our own independent verification every single time.”
+            - generic [ref=e178]:
+              - img "Dr. Michael Reed" [ref=e181]
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: Dr. Michael Reed
+                - paragraph [ref=e184]: Research Lead · Biochem Lab
+          - generic [ref=e186]:
+            - generic "5 out of 5" [ref=e187]:
+              - img [ref=e188]
+              - img [ref=e190]
+              - img [ref=e192]
+              - img [ref=e194]
+              - img [ref=e196]
+            - paragraph [ref=e198]: “Cold-chain handling is flawless and dispatch is genuinely same-day. Vials arrive properly lyophilised, sealed and documented — nothing left to chance.”
+            - generic [ref=e199]:
+              - img "Emily Carter" [ref=e202]
+              - generic [ref=e203]:
+                - paragraph [ref=e204]: Emily Carter
+                - paragraph [ref=e205]: Lab Manager · Cellular Research
+          - generic [ref=e207]:
+            - generic "5 out of 5" [ref=e208]:
+              - img [ref=e209]
+              - img [ref=e211]
+              - img [ref=e213]
+              - img [ref=e215]
+              - img [ref=e217]
+            - paragraph [ref=e219]: “We switched our entire metabolic-research supply to ALLUVI. Consistency between lots is the difference — our results are finally reproducible.”
+            - generic [ref=e220]:
+              - img "Sofia Bennett" [ref=e223]
+              - generic [ref=e224]:
+                - paragraph [ref=e225]: Sofia Bennett
+                - paragraph [ref=e226]: Principal Investigator
+      - generic [ref=e228]:
+        - generic [ref=e229]:
+          - generic [ref=e231]: Product FAQ
+          - heading "Retatrutide — explained." [level=2] [ref=e233]
+        - generic [ref=e235]:
+          - generic [ref=e236]:
+            - button "01 Is Retatrutide 20 MG third-party tested?" [expanded] [ref=e237]:
+              - generic [ref=e238]: "01"
+              - generic [ref=e239]: Is Retatrutide 20 MG third-party tested?
+              - img [ref=e241]
+            - paragraph [ref=e244]: Yes. Every lot of Retatrutide 20 MG is verified by HPLC and mass spectrometry, and ships with a batch-specific certificate of analysis you can match against your own results.
+          - button "02 How is Retatrutide 20 MG shipped and stored?" [ref=e246]:
+            - generic [ref=e247]: "02"
+            - generic [ref=e248]: How is Retatrutide 20 MG shipped and stored?
+            - img [ref=e250]
+          - button "03 Can I use Retatrutide 20 MG for personal use?" [ref=e253]:
+            - generic [ref=e254]: "03"
+            - generic [ref=e255]: Can I use Retatrutide 20 MG for personal use?
+            - img [ref=e257]
+          - button "04 What if I need a different quantity?" [ref=e260]:
+            - generic [ref=e261]: "04"
+            - generic [ref=e262]: What if I need a different quantity?
+            - img [ref=e264]
+      - generic [ref=e267]:
+        - generic [ref=e268]:
+          - generic [ref=e270]: Continue exploring
+          - heading "Related compounds." [level=2] [ref=e272]
+        - generic [ref=e273]:
+          - link "Retatrutide 40 MG 01 / ALLUVI Weight Management Retatrutide 40 MG The high-capacity Retatrutide vial for extended triple-agonist metabolic research. Research price AED 690 Add Retatrutide to cart" [ref=e275]:
+            - /url: /product/retatrutide-40mg
+            - generic [ref=e276]:
+              - img "Retatrutide" [ref=e279]
+              - generic [ref=e280]: 40 MG
+              - generic [ref=e281]: 01 / ALLUVI
+            - generic [ref=e282]:
+              - generic [ref=e283]: Weight Management
+              - heading "Retatrutide 40 MG" [level=3] [ref=e284]
+              - paragraph [ref=e285]: The high-capacity Retatrutide vial for extended triple-agonist metabolic research.
+              - generic [ref=e286]:
+                - generic [ref=e287]:
+                  - generic [ref=e288]: Research price
+                  - text: AED 690
+                - generic [ref=e289]:
+                  - button "Add Retatrutide to cart" [ref=e290]:
+                    - img [ref=e291]
+                  - img [ref=e294]
+          - link "Tirzepatide 5 MG 02 / ALLUVI Weight Management Tirzepatide 5 MG An entry-scale dual-agonist research vial for GLP-1 and GIP metabolic study. Research price AED 190 Add Tirzepatide to cart" [ref=e297]:
+            - /url: /product/tirzepatide-5mg
+            - generic [ref=e298]:
+              - img "Tirzepatide" [ref=e301]
+              - generic [ref=e302]: 5 MG
+              - generic [ref=e303]: 02 / ALLUVI
+            - generic [ref=e304]:
+              - generic [ref=e305]: Weight Management
+              - heading "Tirzepatide 5 MG" [level=3] [ref=e306]
+              - paragraph [ref=e307]: An entry-scale dual-agonist research vial for GLP-1 and GIP metabolic study.
+              - generic [ref=e308]:
+                - generic [ref=e309]:
+                  - generic [ref=e310]: Research price
+                  - text: AED 190
+                - generic [ref=e311]:
+                  - button "Add Tirzepatide to cart" [ref=e312]:
+                    - img [ref=e313]
+                  - img [ref=e316]
+          - link "Tirzepatide Hot 20 MG 03 / ALLUVI Weight Management Tirzepatide 20 MG The standard-capacity dual-agonist Tirzepatide vial for core metabolic research. Research price AED 430 Add Tirzepatide to cart" [ref=e319]:
+            - /url: /product/tirzepatide-20mg
+            - generic [ref=e320]:
+              - img "Tirzepatide" [ref=e323]
+              - generic [ref=e325]:
+                - img [ref=e326]
+                - text: Hot
+              - generic [ref=e328]: 20 MG
+              - generic [ref=e329]: 03 / ALLUVI
+            - generic [ref=e330]:
+              - generic [ref=e331]: Weight Management
+              - heading "Tirzepatide 20 MG" [level=3] [ref=e332]
+              - paragraph [ref=e333]: The standard-capacity dual-agonist Tirzepatide vial for core metabolic research.
+              - generic [ref=e334]:
+                - generic [ref=e335]:
+                  - generic [ref=e336]: Research price
+                  - text: AED 430
+                - generic [ref=e337]:
+                  - button "Add Tirzepatide to cart" [ref=e338]:
+                    - img [ref=e339]
+                  - img [ref=e342]
+  - contentinfo [ref=e344]:
+    - generic:
+      - generic: ALLUVI
+    - generic [ref=e345]:
+      - generic [ref=e346]:
+        - generic [ref=e347]:
+          - generic "ALLUVI" [ref=e348]:
+            - img [ref=e349]
+            - generic [ref=e352]: ALLUVI
+          - paragraph [ref=e353]: High-purity research compounds — engineered, verified and dispatched across the UAE.
+          - generic [ref=e354]:
+            - link "hello@alluvi.com" [ref=e355]:
+              - /url: mailto:hello@alluvi.com
+              - img [ref=e356]
+              - text: hello@alluvi.com
+            - link "+971 50 000 0000" [ref=e359]:
+              - /url: tel:+971500000000
+              - img [ref=e360]
+              - text: +971 50 000 0000
+            - paragraph [ref=e362]:
+              - img [ref=e363]
+              - text: Dubai Science Park, Dubai, United Arab Emirates
+        - generic [ref=e366]:
+          - heading "Explore" [level=3] [ref=e367]
+          - list [ref=e368]:
+            - listitem [ref=e369]:
+              - link "Home" [ref=e370]:
+                - /url: /
+            - listitem [ref=e371]:
+              - link "All Peptides" [ref=e372]:
+                - /url: /shop
+            - listitem [ref=e373]:
+              - link "Why ALLUVI" [ref=e374]:
+                - /url: /#why
+            - listitem [ref=e375]:
+              - link "FAQ" [ref=e376]:
+                - /url: /#faq
+            - listitem [ref=e377]:
+              - link "Contact" [ref=e378]:
+                - /url: /#contact
+        - generic [ref=e379]:
+          - heading "Categories" [level=3] [ref=e380]
+          - list [ref=e381]:
+            - listitem [ref=e382]:
+              - link "Healing & Recovery" [ref=e383]:
+                - /url: /shop?cat=Healing+%26+Recovery
+            - listitem [ref=e384]:
+              - link "Weight Management" [ref=e385]:
+                - /url: /shop?cat=Weight+Management
+            - listitem [ref=e386]:
+              - link "Energy & Vitality" [ref=e387]:
+                - /url: /shop?cat=Energy+%26+Vitality
+            - listitem [ref=e388]:
+              - link "Anti-Aging" [ref=e389]:
+                - /url: /shop?cat=Anti-Aging
+        - generic [ref=e390]:
+          - heading "Legal" [level=3] [ref=e391]
+          - list [ref=e392]:
+            - listitem [ref=e393]:
+              - link "Research Disclaimer" [ref=e394]:
+                - /url: /#disclaimer
+            - listitem [ref=e395]:
+              - link "Privacy Policy" [ref=e396]:
+                - /url: /#disclaimer
+            - listitem [ref=e397]:
+              - link "Terms & Conditions" [ref=e398]:
+                - /url: /#disclaimer
+            - listitem [ref=e399]:
+              - link "Shipping & Returns" [ref=e400]:
+                - /url: /#disclaimer
+      - generic [ref=e401]:
+        - paragraph [ref=e402]: Research-use disclaimer
+        - paragraph [ref=e403]: All ALLUVI products are sold strictly as reference materials for in-vitro laboratory research and development use only. They are not drugs, foods, cosmetics or supplements, and are not intended to diagnose, treat, cure or prevent any condition, nor for human or veterinary consumption. By ordering you confirm you are a qualified researcher.
+      - generic [ref=e404]:
+        - paragraph [ref=e405]: © 2026 ALLUVI — Precision research peptides.
+        - generic [ref=e406]:
+          - link "i" [ref=e407]:
+            - /url: https://instagram.com
+          - link "x" [ref=e408]:
+            - /url: https://x.com
+          - link "l" [ref=e409]:
+            - /url: https://linkedin.com
+          - link "t" [ref=e410]:
+            - /url: https://telegram.org
+          - button "Back to top" [ref=e411]:
+            - img [ref=e412]
+  - link "Chat on WhatsApp" [ref=e414]:
+    - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I'd%20like%20to%20ask%20about%20your%20research%20peptides.
+    - img [ref=e415]
+    - generic: Chat with ALLUVI
+  - complementary [ref=e420]:
+    - generic [ref=e421]:
+      - generic [ref=e422]:
+        - img [ref=e423]
+        - heading "Research Cart[1]" [level=2] [ref=e427]:
+          - text: Research Cart
+          - generic [ref=e428]: "[1]"
+      - button "Close cart" [ref=e429]:
+        - img [ref=e430]
+    - generic [ref=e433]:
+      - link "Retatrutide" [ref=e434]:
+        - /url: /product/retatrutide-20mg
+        - img "Retatrutide" [ref=e435]
+      - generic [ref=e436]:
+        - generic [ref=e437]:
+          - generic [ref=e438]:
+            - heading "Retatrutide" [level=3] [ref=e439]
+            - text: 20 MG
+          - button "Remove Retatrutide" [ref=e440]:
+            - img [ref=e441]
+        - generic [ref=e443]:
+          - generic [ref=e444]:
+            - button "Decrease quantity" [ref=e445]:
+              - img [ref=e446]
+            - generic [ref=e447]: "1"
+            - button "Increase quantity" [ref=e448]:
+              - img [ref=e449]
+          - generic [ref=e451]: AED 410
+    - generic [ref=e452]:
+      - generic [ref=e453]:
+        - generic [ref=e454]: Estimated total
+        - generic [ref=e455]: AED 410
+      - paragraph [ref=e456]: Final pricing confirmed on WhatsApp
+      - link "Checkout via WhatsApp" [ref=e457]:
+        - /url: https://wa.me/971500000000?text=Hello%20ALLUVI%2C%20I'd%20like%20to%20place%20a%20research%20order%3A%0A%0A%E2%80%A2%20Retatrutide%20(20%20MG)%20%C3%971%20%E2%80%94%20AED%20410%0A%0AEstimated%20total%3A%20AED%20410%0A%0APlease%20confirm%20availability%20and%20dispatch.
+        - img [ref=e458]
+        - text: Checkout via WhatsApp
